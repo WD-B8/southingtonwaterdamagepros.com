@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 50" width="360" height="50" role="img" aria-label="Southington Water Damage Pros">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC53D"/><stop offset=".55" stop-color="#FF7A18"/><stop offset="1" stop-color="#FF2E88"/></linearGradient></defs>
+<circle cx="25" cy="25" r="22" fill="url(#g)"/>
+<path d="M25 9 C25 9 14 22 14 29 a11 11 0 0 0 22 0 C36 22 25 9 25 9 Z" fill="#0B0B0F"/>
+<path d="M18 30 L25 24 L32 30" fill="none" stroke="#FFC53D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58" y="32" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" fill="#FBF7F2" textLength="298" lengthAdjust="spacingAndGlyphs">Southington Water Damage Pros</text>
+</svg>
